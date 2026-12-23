@@ -1,0 +1,32 @@
+[
+  {
+    "id": "CAM-1",
+    "revision": 1,
+    "text": "The camera loan period is 7 days."
+  },
+  {
+    "id": "CAM-2",
+    "revision": 1,
+    "text": "The camera deposit is 25 credits."
+  },
+  {
+    "id": "CAM-3",
+    "revision": 1,
+    "text": "The camera pickup point is Desk C."
+  },
+  {
+    "id": "TRI-1",
+    "revision": 1,
+    "text": "The tripod loan period is 14 days."
+  },
+  {
+    "id": "TRI-2",
+    "revision": 1,
+    "text": "The tripod deposit is 10 credits."
+  },
+  {
+    "id": "TRI-3",
+    "revision": 1,
+    "text": "The tripod pickup point is Desk A."
+  }
+]

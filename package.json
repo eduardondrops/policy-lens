@@ -1,0 +1,1 @@
+{"name":"policy-lens","private":true,"type":"module","scripts":{"test":"node --test test.mjs","model":"node download.mjs","demo":"node demo.mjs","evaluate":"node evaluate.mjs"},"dependencies":{"@huggingface/transformers":"3.8.1"}}
